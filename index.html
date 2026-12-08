@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wedding of Raka & Nadya — 13.12.26</title>
+  <!-- Google Fonts: Syne (Display Gen-Z) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Remix Icon -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- COVER / LOCK SCREEN OVERLAY -->
+  <section id="cover-overlay" class="cover-screen">
+    <div class="cover-card">
+      <span class="pill-badge">✨ YOU'RE OFFICIALLY INVITED</span>
+      <p class="subtitle">The Wedding Era of</p>
+      <h1 class="hero-names">RAKA <span class="ampersand">&</span> NADYA</h1>
+      <p class="date-tag">MINGGU, 13 DESEMBER 2026</p>
+
+      <div class="guest-box">
+        <small>Special Invite For:</small>
+        <h3 id="guest-name">Bestie & Family</h3>
+      </div>
+
+      <button id="open-invite-btn" class="btn-primary">
+        <i class="ri-mail-open-line"></i> Buka Undangan
+      </button>
+    </div>
+  </section>
+
+  <!-- FLOATING MUSIC PLAYER -->
+  <div class="music-fab" id="music-toggle" title="Play/Pause Soundtrack">
+    <i class="ri-disc-line spin" id="music-icon"></i>
+    <span id="music-status">Our Vibe: Off</span>
+  </div>
+  <!-- Ganti src dengan link/file mp3 pilihanmu -->
+  <audio id="bg-music" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- MAIN CONTENT (BENTO GRID LAYOUT) -->
+  <main id="main-content" class="container hidden">
+    
+    <!-- RUNNING TEXT MARQUEE -->
+    <div class="marquee-wrap">
+      <div class="marquee-content">
+        <span>💍 NEW CHAPTER UNLOCKED • SUNDAY, 13 DEC 2026 • NO BAD VIBES ONLY LOVE • RAKA & NADYA WEDDING • </span>
+        <span>💍 NEW CHAPTER UNLOCKED • SUNDAY, 13 DEC 2026 • NO BAD VIBES ONLY LOVE • RAKA & NADYA WEDDING • </span>
+      </div>
+    </div>
+
+    <!-- HERO BENTO -->
+    <header class="bento-grid hero-grid">
+      <div class="bento-card card-lime hero-intro">
+        <div class="top-tags">
+          <span class="tag-dark">#RakaNadyaEndgame</span>
+          <span class="tag-outline">13.12.2026</span>
+        </div>
+        <h2>Finally, We're Making It Official! 🥂</h2>
+        <p>Dari sekadar teman nongkrong sampai akhirnya sepakat buat satu frekuensi seumur hidup. Kehadiran kalian bakal bikin momen ini makin pecah!</p>
+      </div>
+
+      <div class="bento-card card-photo polaroid-card">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Couple Photo">
+        <div class="polaroid-caption">pov: us on 13 Dec 2026 📸</div>
+      </div>
+    </header>
+
+    <!-- COUNTDOWN BENTO -->
+    <section class="bento-card card-dark countdown-section">
+      <div class="section-header">
+        <span class="pill-lime">⏳ COUNTDOWN TO THE BIG DAY</span>
+        <h3>Minggu, 13 Desember 2026</h3>
+      </div>
+      <div class="countdown-boxes" id="countdown">
+        <div class="time-box"><span id="days">00</span><small>Hari</small></div>
+        <div class="time-box"><span id="hours">00</span><small>Jam</small></div>
+        <div class="time-box"><span id="minutes">00</span><small>Menit</small></div>
+        <div class="time-box"><span id="seconds">00</span><small>Detik</small></div>
+      </div>
+    </section>
+
+    <!-- COUPLE PROFILE BENTO -->
+    <section class="bento-grid couple-grid">
+      <div class="bento-card card-white">
+        <span class="role-badge">THE GROOM 🤵🏻</span>
+        <h3>Raka Pratama, S.Kom</h3>
+        <p class="ig-handle"><i class="ri-instagram-line"></i> @rakapratama</p>
+        <p class="parents">Putra pertama dari Bapak Hendra Wijaya & Ibu Sari Dewi</p>
+      </div>
+
+      <div class="bento-card card-pink">
+        <span class="role-badge">THE BRIDE 👰🏻‍♀️</span>
+        <h3>Nadya Azzahra, S.Ds</h3>
+        <p class="ig-handle"><i class="ri-instagram-line"></i> @nadyaazzahra</p>
+        <p class="parents">Putri kedua dari Bapak Budi Santoso & Ibu Rina Marlina</p>
+      </div>
+    </section>
+
+    <!-- EVENT DETAILS BENTO -->
+    <section class="bento-grid event-grid">
+      <div class="bento-card card-white">
+        <div class="event-icon">💍</div>
+        <h3>Akad Nikah</h3>
+        <p class="event-date">Minggu, 13 Desember 2026</p>
+        <p class="event-time">08.00 – 10.00 WIB</p>
+        <p class="event-loc"><strong>Glasshouse Venue Depok</strong><br>Jl. Margonda Raya No. 88, Depok</p>
+      </div>
+
+      <div class="bento-card card-lavender">
+        <div class="event-icon">🎉</div>
+        <h3>Intimate Party & Resepsi</h3>
+        <p class="event-date">Minggu, 13 Desember 2026</p>
+        <p class="event-time">11.00 – 14.00 WIB</p>
+        <p class="event-loc"><strong>Glasshouse Venue Depok</strong><br>Dresscode: Smart Casual / Earth Tone</p>
+        <a href="https://maps.google.com" target="_blank" class="btn-dark-sm">
+          <i class="ri-map-pin-2-line"></i> Buka Google Maps
+        </a>
+      </div>
+    </section>
+
+    <!-- DIGITAL GIFT / CASHLESS -->
+    <section class="bento-card card-white gift-section">
+      <span class="pill-badge">💸 DIGITAL GIFT</span>
+      <h3>Wedding Gift (Cashless Era)</h3>
+      <p>Doa restu kalian sudah lebih dari cukup, tapi kalau mau kirim tanda kasih digital bisa langsung tap tombol copy di bawah:</p>
+      
+      <div class="bank-grid">
+        <div class="bank-card">
+          <div class="bank-name">BANK MANDIRI</div>
+          <div class="acc-num" id="rek1">1570009876543</div>
+          <div class="acc-owner">a.n. Raka Pratama</div>
+          <button class="btn-copy" onclick="copyText('rek1', this)">
+            <i class="ri-file-copy-line"></i> Copy No. Rek
+          </button>
+        </div>
+
+        <div class="bank-card">
+          <div class="bank-name">BCA / E-WALLET</div>
+          <div class="acc-num" id="rek2">5460123456</div>
+          <div class="acc-owner">a.n. Nadya Azzahra</div>
+          <button class="btn-copy" onclick="copyText('rek2', this)">
+            <i class="ri-file-copy-line"></i> Copy No. Rek
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP & WISHES WALL -->
+    <section class="bento-grid rsvp-grid">
+      <div class="bento-card card-lime">
+        <h3>Konfirmasi Kehadiran (RSVP) 💌</h3>
+        <form id="rsvp-form">
+          <input type="text" id="sender-name" placeholder="Nama Kamu / Bestie" required />
+          <select id="attendance" required>
+            <option value="" disabled selected>Bisa hadir nggak nih?</option>
+            <option value="Hadir Gas! 🔥">Hadir Gas! 🔥</option>
+            <option value="Masih Tentatif 🤔">Masih Tentatif 🤔</option>
+            <option value="Maaf Belum Bisa Hadir 🙏">Maaf Belum Bisa Hadir 🙏</option>
+          </select>
+          <textarea id="wish-text" rows="3" placeholder="Tulis ucapan & doa paling gokil buat pengantin..." required></textarea>
+          <button type="submit" class="btn-dark">Kirim Ucapan ✨</button>
+        </form>
+      </div>
+
+      <div class="bento-card card-white wishes-wall">
+        <h3>Wishes Wall 💬</h3>
+        <div id="wishes-list" class="wishes-container">
+          <!-- Contoh ucapan default -->
+          <div class="wish-item">
+            <div class="wish-header">
+              <strong>Dimas & Geng Kampus</strong>
+              <span class="status-pill">Hadir Gas! 🔥</span>
+            </div>
+            <p>Selamat menempuh hidup baru bro Raka & Nadya! Akhirnya sah juga setelah sekian purnama!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>Made with ♥ for Raka & Nadya • 13.12.2026</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
