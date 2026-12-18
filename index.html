@@ -3,98 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Wedding of Raka & Nadya — 13.12.26</title>
-  <!-- Google Fonts: Syne, Instrument Serif & Plus Jakarta Sans -->
+  <title>The Wedding of Reza & Nadien — 20.12.26</title>
+  <!-- Google Fonts: Great Vibes, Instrument Serif & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <!-- Remix Icon -->
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ANIMASI KELOPAK MAWAR MERAH -->
-  <div class="petals-container" aria-hidden="true">
-    <span class="petal"></span>
-    <span class="petal"></span>
-    <span class="petal"></span>
-    <span class="petal"></span>
-    <span class="petal"></span>
-    <span class="petal"></span>
-    <span class="petal"></span>
-    <span class="petal"></span>
-    <span class="petal"></span>
-    <span class="petal"></span>
-  </div>
-
-  <!-- AMBIENT GLOW -->
-  <div class="glow-orb orb-rose"></div>
-  <div class="glow-orb orb-burgundy"></div>
-
-  <!-- COVER / LOCK SCREEN OVERLAY -->
+  <!-- COVER SCREEN (FULL PHOTO STYLE - UKURAN HP) -->
   <section id="cover-overlay" class="cover-screen">
-    <div class="cover-card">
-      <div class="rose-emblem">🌹</div>
-      <span class="pill-badge">✦ LOVE IN FULL BLOOM ✦</span>
-      <p class="subtitle">The Wedding Era of</p>
-      <h1 class="hero-names">RAKA <span class="ampersand">&</span> NADYA</h1>
-      <p class="date-tag">MINGGU • 13 DESEMBER 2026</p>
+    <div class="cover-frame">
+      <!-- Ganti src dengan foto berdua pilihanmu (assets/cover.jpg) -->
+      <img
+        src="assets/cover.jpg"
+        alt="Foto Cover Reza & Nadien"
+        class="cover-bg-img"
+        onerror="this.src='assets/foto1.jpeg'"
+      />
+      <div class="cover-gradient"></div>
 
-      <div class="guest-box">
-        <small>Specially Invited:</small>
-        <h3 id="guest-name">Bestie & Family</h3>
+      <div class="cover-content">
+        <p class="cover-bismillah">Bismillahirrahmanirrahim</p>
+        <h1 class="cover-script-names">Reza<br><span>&amp;</span><br>Nadien</h1>
+
+        <div class="cover-guest-info">
+          <p class="cover-label">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+          <h3 id="guest-name">Keluarga &amp; Sahabat</h3>
+          <p class="cover-place">di Tempat</p>
+        </div>
+
+        <button id="open-invite-btn" class="btn-cover-pill">
+          <i class="ri-arrow-right-s-line"></i> BUKA UNDANGAN
+        </button>
       </div>
-
-      <button id="open-invite-btn" class="btn-primary">
-        <i class="ri-mail-open-line"></i> Buka Undangan
-      </button>
     </div>
   </section>
 
   <!-- FLOATING MUSIC PLAYER -->
-  <div class="music-fab" id="music-toggle" title="Play/Pause Soundtrack">
-    <i class="ri-disc-line spin" id="music-icon"></i>
-    <span id="music-status">Our Vibe: Off</span>
+  <div class="music-fab" id="music-toggle" title="Play/Pause Musik">
+    <i class="ri-disc-line spin paused" id="music-icon"></i>
+    <span id="music-status">Music: Off</span>
   </div>
+  <!-- Ganti src dengan file mp3 kamu (assets/lagu.mp3) -->
   <audio id="bg-music" loop>
-    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    <source src="assets/lagu.mp3" type="audio/mpeg">
   </audio>
 
-  <!-- MAIN CONTENT (BENTO ROMANTIC ROSE) -->
+  <!-- MAIN CONTENT (UKURAN HP 480px) -->
   <main id="main-content" class="container hidden">
-    
-    <!-- RUNNING TEXT MARQUEE -->
-    <div class="marquee-wrap">
-      <div class="marquee-content">
-        <span>🌹 MADLY, DEEPLY, FOREVER • SUNDAY, 13 DEC 2026 • RAKA & NADYA ENDGAME • NO BAD VIBES ONLY LOVE • </span>
-        <span>🌹 MADLY, DEEPLY, FOREVER • SUNDAY, 13 DEC 2026 • RAKA & NADYA ENDGAME • NO BAD VIBES ONLY LOVE • </span>
-      </div>
-    </div>
 
-    <!-- HERO BENTO -->
-    <header class="bento-grid hero-grid">
-      <div class="bento-card card-velvet hero-intro">
-        <div class="top-tags">
-          <span class="tag-rose">#RakaNadyaEndgame</span>
-          <span class="tag-outline">13.12.2026</span>
-        </div>
-        <h2>Forever Looks <span class="serif-italic">So Good</span> on Us. 🌹</h2>
-        <p>Dari sekadar cerita tanpa rencana, tumbuh jadi cinta yang saling menjaga. Kehadiran dan doa kalian bakal bikin hari paling romantis kami terasa sempurna.</p>
-      </div>
-
-      <div class="bento-card card-glass polaroid-card">
-        <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=800&q=80" alt="Red Rose Couple Aesthetic">
-        <div class="polaroid-caption">pov: blooming together • 13.12.26 🌹</div>
-      </div>
+    <!-- PEMBUKA & BISMILLAH -->
+    <header class="bento-card card-velvet hero-header">
+      <p class="arabic-heading">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+      <span class="pill-gold">✦ BISMILLAHIRRAHMANIRRAHIM ✦</span>
+      <h2>With Love & Gratitude, <span class="serif-italic">We Invite You.</span></h2>
+      <p class="intro-desc">
+        Assalamu’alaikum Warahmatullahi Wabarakatuh.<br>
+        Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan acara pernikahan kami:
+      </p>
     </header>
 
-    <!-- COUNTDOWN BENTO -->
+    <!-- COUNTDOWN -->
     <section class="bento-card card-glass countdown-section">
-      <div class="section-header">
-        <span class="pill-rose">⏳ COUNTING DOWN TO FOREVER</span>
-        <h3>Minggu, 13 Desember 2026</h3>
-      </div>
+      <span class="pill-gold">⏳ MENUJU HARI BAHAGIA</span>
+      <h3>Minggu, 20 Desember 2026</h3>
       <div class="countdown-boxes" id="countdown">
         <div class="time-box"><span id="days">00</span><small>Hari</small></div>
         <div class="time-box"><span id="hours">00</span><small>Jam</small></div>
@@ -103,106 +79,169 @@
       </div>
     </section>
 
-    <!-- COUPLE PROFILE BENTO -->
+    <!-- PEMBATAS EMAS MINIMALIS -->
+    <div class="gold-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="diamond">✦</span>
+      <span class="line"></span>
+    </div>
+
+    <!-- 2 KOLOM FOTO MEMPELAI PRIA & WANITA -->
     <section class="bento-grid couple-grid">
-      <div class="bento-card card-dark">
-        <span class="role-badge">THE GROOM ✦</span>
-        <h3>Raka Pratama, <span class="serif-italic">S.Kom</span></h3>
-        <p class="ig-handle"><i class="ri-instagram-line"></i> @rakapratama</p>
-        <p class="parents">Putra pertama dari Bapak Hendra Wijaya & Ibu Sari Dewi</p>
-      </div>
-
-      <div class="bento-card card-crimson">
-        <span class="role-badge">THE BRIDE ✦</span>
-        <h3>Nadya Azzahra, <span class="serif-italic">S.Ds</span></h3>
-        <p class="ig-handle"><i class="ri-instagram-line"></i> @nadyaazzahra</p>
-        <p class="parents">Putri kedua dari Bapak Budi Santoso & Ibu Rina Marlina</p>
-      </div>
-    </section>
-
-    <!-- EVENT DETAILS BENTO -->
-    <section class="bento-grid event-grid">
-      <div class="bento-card card-glass">
-        <div class="event-icon">💍</div>
-        <h3>Akad <span class="serif-italic">Nikah</span></h3>
-        <p class="event-date">Minggu, 13 Desember 2026</p>
-        <p class="event-time">08.00 – 10.00 WIB</p>
-        <p class="event-loc"><strong>Glasshouse Venue Depok</strong><br>Jl. Margonda Raya No. 88, Depok</p>
-      </div>
-
-      <div class="bento-card card-blush">
-        <div class="event-icon">🌹</div>
-        <h3>Intimate <span class="serif-italic">Reception</span></h3>
-        <p class="event-date">Minggu, 13 Desember 2026</p>
-        <p class="event-time">11.00 – 14.00 WIB</p>
-        <p class="event-loc"><strong>Glasshouse Venue Depok</strong><br>Dresscode: Black, Burgundy, or Red Rose</p>
-        <a href="https://maps.google.com" target="_blank" class="btn-dark-sm">
-          <i class="ri-map-pin-2-line"></i> Buka Google Maps
-        </a>
-      </div>
-    </section>
-
-    <!-- DIGITAL GIFT / CASHLESS -->
-    <section class="bento-card card-glass gift-section">
-      <span class="pill-rose">💌 DIGITAL GIFT</span>
-      <h3>Wedding Gift <span class="serif-italic">(Cashless Era)</span></h3>
-      <p>Kehadiran dan doa restu kalian adalah hadiah terindah. Jika ingin mengirimkan tanda kasih digital, bisa langsung tap tombol copy di bawah:</p>
-      
-      <div class="bank-grid">
-        <div class="bank-card">
-          <div class="bank-name">BANK MANDIRI</div>
-          <div class="acc-num" id="rek1">1570009876543</div>
-          <div class="acc-owner">a.n. Raka Pratama</div>
-          <button class="btn-copy" onclick="copyText('rek1', this)">
-            <i class="ri-file-copy-line"></i> Copy No. Rek
-          </button>
+      <div class="bento-card card-dark profile-card">
+        <div class="profile-photo-wrap">
+          <img src="assets/reza.png" loading="lazy" alt="Foto Mempelai Pria - Reza" onerror="this.src='https://placehold.co/400x500/2D060A/F8F0E8?text=Foto+Reza'">
         </div>
+        <span class="role-badge">THE GROOM</span>
+        <h3>Reza</h3>
+        <p class="full-name">Reza Raft Davis</p>
+      </div>
 
-        <div class="bank-card">
-          <div class="bank-name">BCA / E-WALLET</div>
-          <div class="acc-num" id="rek2">5460123456</div>
-          <div class="acc-owner">a.n. Nadya Azzahra</div>
-          <button class="btn-copy" onclick="copyText('rek2', this)">
-            <i class="ri-file-copy-line"></i> Copy No. Rek
-          </button>
+      <div class="bento-card card-crimson profile-card">
+        <div class="profile-photo-wrap">
+          <img src="assets/nadien.png" loading="lazy" alt="Foto Mempelai Wanita - Nadien" onerror="this.src='https://placehold.co/400x500/5F0E18/F8F0E8?text=Foto+Nadien'">
+        </div>
+        <span class="role-badge">THE BRIDE</span>
+        <h3>Nadien</h3>
+        <p class="full-name">Nadien Riviera Bezthozheva</p>
+      </div>
+    </section>
+
+    <!-- KUTIPAN AYAT AL-QUR'AN -->
+    <section class="bento-card card-glass quote-card">
+      <span class="quote-ornament">✦</span>
+      <p class="arabic-verse">
+        وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+      </p>
+      <p class="verse-meaning">
+        “Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram bersamanya, serta menjadikan rasa kasih dan sayang di antara kalian.”
+      </p>
+      <span class="verse-ref">— QS. Ar-Rum: 21 —</span>
+    </section>
+
+    <!-- PEMBATAS EMAS MINIMALIS -->
+    <div class="gold-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="diamond">✦</span>
+      <span class="line"></span>
+    </div>
+
+    <!-- 4 KOLOM FOTO BERDUA (OUR GALLERY) -->
+    <section class="bento-card card-glass gallery-section">
+      <div class="section-title">
+        <span class="pill-gold">📸 OUR MOMENTS</span>
+        <h3>Reza & <span class="serif-italic">Nadien</span></h3>
+      </div>
+      <div class="gallery-grid-4">
+        <div class="gallery-item">
+          <img src="assets/foto1.jpeg" loading="lazy" alt="Foto Berdua 1" onerror="this.src='https://placehold.co/400x500/2D060A/F8F0E8?text=Foto+1'">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/foto2.jpeg" loading="lazy" alt="Foto Berdua 2" onerror="this.src='https://placehold.co/400x500/5F0E18/F8F0E8?text=Foto+2'">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/foto3.jpeg" loading="lazy" alt="Foto Berdua 3" onerror="this.src='https://placehold.co/400x500/5F0E18/F8F0E8?text=Foto+3'">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/foto4.jpeg" loading="lazy" alt="Foto Berdua 4" onerror="this.src='https://placehold.co/400x500/2D060A/F8F0E8?text=Foto+4'">
         </div>
       </div>
     </section>
 
-    <!-- RSVP & WISHES WALL -->
+    <!-- PEMBATAS EMAS MINIMALIS -->
+    <div class="gold-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="diamond">✦</span>
+      <span class="line"></span>
+    </div>
+
+    <!-- DETAIL ACARA & PETA MAPS -->
+    <section class="bento-card card-velvet event-map-card">
+      <div class="event-info">
+        <span class="pill-gold">📅 SAVE THE DATE</span>
+        <h3>Akad & <span class="serif-italic">Resepsi</span></h3>
+        <div class="event-details-row">
+          <div class="detail-pill">
+            <i class="ri-calendar-event-line"></i>
+            <div>
+              <small>Hari & Tanggal</small>
+              <strong>Minggu, 20 Desember 2026</strong>
+            </div>
+          </div>
+          <div class="detail-pill">
+            <i class="ri-time-line"></i>
+            <div>
+              <small>Waktu</small>
+              <strong>10.00 WIB – Selesai</strong>
+            </div>
+          </div>
+        </div>
+        <p class="venue-address">
+          <i class="ri-map-pin-2-line"></i> <strong>Lokasi Acara</strong><br>
+          Jl. Pondok Ranggon, Gg. Amanah 3, RT 002/002<br>
+          Kec. Cipayung, Jakarta Timur 13860
+        </p>
+      </div>
+
+      <!-- EMBED GOOGLE MAPS -->
+      <div class="map-wrap">
+        <iframe
+          src="https://maps.google.com/maps?q=Jl.+Pondok+Ranggon+Gg.+Amanah+3+RT+002+RW+002+Cipayung+Jakarta+Timur+13860&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="260"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <a href="https://maps.app.goo.gl/7wQdkwavjj4Qrqrr5" target="_blank" class="btn-primary map-btn">
+        <i class="ri-direction-line"></i> Petunjuk Arah Google Maps
+      </a>
+    </section>
+
+    <!-- RSVP & UCAPAN -->
     <section class="bento-grid rsvp-grid">
-      <div class="bento-card card-velvet">
-        <h3>Konfirmasi Kehadiran <span class="serif-italic">(RSVP)</span> 🌹</h3>
+      <div class="bento-card card-glass">
+        <h3>Konfirmasi Kehadiran <span class="serif-italic">(RSVP)</span></h3>
         <form id="rsvp-form">
-          <input type="text" id="sender-name" placeholder="Nama Kamu / Bestie" required />
+          <input type="text" id="sender-name" placeholder="Nama Lengkap" required />
           <select id="attendance" required>
-            <option value="" disabled selected>Bisa hadir merayakan bersama?</option>
-            <option value="Hadir Gas! 🌹">Hadir Gas! 🌹</option>
-            <option value="Masih Tentatif ✨">Masih Tentatif ✨</option>
-            <option value="Doa dari Jauh 🤍">Doa dari Jauh 🤍</option>
+            <option value="" disabled selected>Apakah berkenan hadir?</option>
+            <option value="Hadir, InsyaAllah">Hadir, InsyaAllah</option>
+            <option value="Masih Tentatif">Masih Tentatif</option>
+            <option value="Maaf Belum Bisa Hadir">Maaf Belum Bisa Hadir</option>
           </select>
-          <textarea id="wish-text" rows="3" placeholder="Tulis doa & ucapan paling romantis buat pengantin..." required></textarea>
-          <button type="submit" class="btn-rose">Kirim Ucapan ✦</button>
+          <textarea id="wish-text" rows="3" placeholder="Tulis doa terbaik untuk Reza & Nadien..." required></textarea>
+          <button type="submit" class="btn-maroon">Kirim Ucapan & Doa ✦</button>
         </form>
       </div>
 
       <div class="bento-card card-glass wishes-wall">
-        <h3>Love Notes & <span class="serif-italic">Wishes</span> 💬</h3>
+        <h3>Doa & <span class="serif-italic">Ucapan</span></h3>
         <div id="wishes-list" class="wishes-container">
           <div class="wish-item">
             <div class="wish-header">
-              <strong>Dimas & Geng Kampus</strong>
-              <span class="status-pill">Hadir Gas! 🌹</span>
+              <strong>Sahabat Dekat</strong>
+              <span class="status-pill">Hadir, InsyaAllah</span>
             </div>
-            <p>Selamat menempuh hidup baru Raka & Nadya! Semoga cintanya selalu mekar kayak mawar merah!</p>
+            <p>Barakallahu lakuma wa baraka 'alaikuma wa jama'a bainakuma fii khair. Semoga sakinah, mawaddah, warahmah Reza & Nadien!</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-      <p>Made with Love & Red Roses for Raka & Nadya • 13.12.2026</p>
+    <!-- PENUTUP & ALHAMDULILLAH -->
+    <footer class="bento-card card-dark closing-card">
+      <p class="closing-desc">
+        Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.
+      </p>
+      <p class="arabic-heading">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</p>
+      <p class="alhamdulillah-text">Alhamdulillahirabbil ‘Alamin</p>
+      <p class="salam-closing">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+      <div class="closing-names">Reza &amp; Nadien</div>
+      <small class="footer-note">20 . 12 . 2026</small>
     </footer>
 
   </main>
